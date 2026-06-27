@@ -1,0 +1,6 @@
+>seq1 Valid protein sequence 1
+ACDEFGHIKLMNPQRSTVWY
+>seq2 Duplicate of seq1
+ACDEFGHIKLMNPQRSTVWY
+>seq3 Another valid sequence
+ACDEFGHIKLMNPQRSTVWYACDEFGHIKLMNPQRSTVWY

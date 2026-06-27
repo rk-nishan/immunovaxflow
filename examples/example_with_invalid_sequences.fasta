@@ -1,0 +1,10 @@
+>seq_lowercase
+acdefghiklmnpqrstvwy
+>seq_whitespace
+ACDE FGHI KLMN PQRS TVWY
+>seq_invalid_chars
+ACDEFGHIKLMNPQRSTVWYZ
+>seq_numbers_and_asterisk
+ACDEFGHIKL123*
+>seq_valid
+MVAAAWGPLLLLLLLL
